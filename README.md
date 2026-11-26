@@ -13,7 +13,7 @@ an OpenAI-compatible HTTP endpoint.
 
 ## API Endpoint
 
-- Base URL: `https://YOUR-PERMANENT-DOMAIN/v1`
+- Base URL: `https://bhajanlal-api-production.up.railway.app/v1`
 - Chat completions: `POST /v1/chat/completions`
 - Models list: `GET /v1/models`
 - Health check: `GET /health`
@@ -45,7 +45,7 @@ Free tier: $0.00 input / $0.00 output per 1M tokens.
 ## Quickstart (curl)
 
 ```bash
-curl -X POST https://YOUR-PERMANENT-DOMAIN/v1/chat/completions \
+curl -X POST https://bhajanlal-api-production.up.railway.app/v1/chat/completions \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer $BHAJANLAL_API_KEY" \
   -d '{
@@ -67,7 +67,7 @@ Add to `~/.config/opencode/opencode.json`:
       "npm": "@ai-sdk/openai-compatible",
       "name": "Bhajanlal",
       "options": {
-        "baseURL": "https://YOUR-PERMANENT-DOMAIN/v1"
+        "baseURL": "https://bhajanlal-api-production.up.railway.app/v1"
       },
       "models": {
         "pro-max-2.5-free": {
